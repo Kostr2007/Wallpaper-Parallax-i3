@@ -1,4 +1,10 @@
+![Material You / Движение обоев](docs/material-you-suite.svg)
+
 # Wallpaper Parallax for i3
+
+> **Движение обоев** · Параллакс и живые сцены в i3 на X11.
+
+[Быстрый запуск](#быстрый-запуск) · [Настройка](#настройка) · [Совместимость и проверка](#совместимость-и-проверка)
 
 Обои плавно прокручиваются по горизонтали при смене рабочего стола i3, как домашний экран старого Android. Пружина подхватывает текущую скорость при быстрой смене стола, а передний план движется быстрее заднего. Живые сцены могут продолжать движение на неподвижном рабочем столе.
 
@@ -185,3 +191,11 @@ wallpaper-parallax = {
 Демонстрацию можно переснять командой `tools/record-demo.sh docs/midnight.png docs`. Для живой сцены добавьте `--live`, чтобы первые четыре секунды показать один рабочий стол. Нужны Xvfb, i3, picom, xwininfo, ffmpeg с `x11grab` и установленная команда `wallpaper-parallax`.
 
 [Android WallpaperService.Engine](https://developer.android.com/reference/android/service/wallpaper/WallpaperService.Engine) · [Пружины Material 3](https://github.com/material-components/material-components-android/blob/master/docs/theming/Motion.md) · [Протокол i3 IPC](https://i3wm.org/docs/ipc.html)
+
+## Экосистема Material You
+
+Связанные части рабочего стола, которые можно подключать отдельно.
+
+[Wallpaper-MY](https://github.com/Kostr2007/Wallpaper-MY) · генератор обоев  
+[Material-You-Terminal](https://github.com/Kostr2007/Material-You-Terminal) · палитра терминала  
+[Rofi-Material-You](https://github.com/Kostr2007/Rofi-Material-You) · лаунчер приложений
